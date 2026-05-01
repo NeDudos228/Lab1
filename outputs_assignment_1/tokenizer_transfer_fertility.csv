@@ -1,0 +1,5 @@
+domain,tokenizer,total_words,total_tokens,fertility_per_word,avg_tokens_per_sentence,variant
+literature,xlm-roberta-base,311110,456328,1.466773809906464,31.685043743924457,baseline_xlmr
+reviews,xlm-roberta-base,27174,40460,1.4889232354456465,15.848021934978457,baseline_xlmr
+literature,xlm-roberta-base,311110,440144,1.4147536241200862,30.561310929037635,augmented_xlmr
+reviews,xlm-roberta-base,27174,39475,1.4526753514388755,15.462201331766549,augmented_xlmr

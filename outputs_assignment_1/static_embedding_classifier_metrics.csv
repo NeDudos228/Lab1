@@ -1,0 +1,3 @@
+method,accuracy,macro_f1
+word2vec_average_pooling_logreg,0.828,0.3282723723679136
+word2vec_tfidf_weighted_pooling_logreg,0.8273333333333334,0.3264533670048003
